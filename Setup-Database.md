@@ -15,3 +15,7 @@ In SQL Server (Express or above), use the database created before and run the ab
     Caution: these files must be executed in that order!
 
 The persistence model in WF 4 is different than that of WF 3.5. The new model is now called InstanceStore instead of PersistenceProvider. An other difference with 3.5 is that in 4.0, there is no tracking participant that writes to a SQL. 
+
+At the end you must have something like this:
+
+![](https://github.com/uni1PBN/Mana/blob/master/Docs/DBManaTables.jpg)
