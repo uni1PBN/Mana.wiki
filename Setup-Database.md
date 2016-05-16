@@ -2,6 +2,8 @@
 ## Setup Database
 Create a new Database in MS SQL Server 2012 or above or in SQLServer Express with a convenient name (my database is called "DBMana") and run the SQL Script (DBManaSetup.sql in the Data Project) to create tables.
 
+![Run script to create tables](https://github.com/uni1PBN/Mana/blob/master/Docs/DBManaSetup.jpg)
+
 ### Workflow Foundation 4.0 Persistence
 The next step is setting up the persistence database objects (tables + store procedures + triggers). Go to "C:\Windows\Microsoft.NET\Framework\v4.0.30319\SQL\en" and there you will find two files:
 
