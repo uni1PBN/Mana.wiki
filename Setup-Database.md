@@ -20,7 +20,7 @@ At the end you must have something like this:
 
 ![](https://github.com/uni1PBN/Mana/blob/master/Docs/DBManaTables.jpg)
 
-Connection String.
+### ## Connection String.
 When your DB is ready you must adapt the connection string in App.config files of the 3 projects (Data, FlowDesigner and HostApplication)
 
 `  <connectionStrings>`
