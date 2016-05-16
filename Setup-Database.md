@@ -5,9 +5,11 @@ Create a new Database in MS SQL Server 2012 or above or in SQLServer Express wit
 ### Workflow Foundation 4.0 Persistence
 The next step is setting up the persistence database objects (tables + store procedures + triggers). Go to "C:\Windows\Microsoft.NET\Framework\v4.0.30319\SQL\en" and there you will find two files:
 
-SqlWorkflowInstanceStoreSchema.sql
-SqlWorkflowInstanceStoreLogic.sql
+1. SqlWorkflowInstanceStoreSchema.sql 
+2. SqlWorkflowInstanceStoreLogic.sql 
+
 In SQL Server (Express or above), use the database created before and run the above scripts to create the required objects.
+ 
+    Caution: these files must be executed in that order!
 
 The persistence model in WF 4 is different than that of WF 3.5. The new model is now called InstanceStore instead of PersistenceProvider. An other difference with 3.5 is that in 4.0, there is no tracking participant that writes to a SQL. 
-
