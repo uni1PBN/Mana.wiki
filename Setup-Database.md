@@ -22,7 +22,7 @@ At the end you must have something like this:
 
 Connection String.
 When your DB is ready you must adapt the connection string in App.config files of the 3 projects (Data, FlowDesigner and HostApplication)
-      <connectionStrings>
-    <add name="DBManaEntities" connectionString="metadata=res://*/Model1.csdl|res://*/Model1.ssdl|res://*/Model1.msl;provider=System.Data.SqlClient;provider connection string='data source=(LocalDB)\MSSQLLocalDB;attachdbfilename=&quot;C:\Users\uni1lab\OneDrive\Projects\Visual Studio 2013\UNI1 Mana\DBMana.mdf&quot;;integrated security=True;connect timeout=30;MultipleActiveResultSets=True;App=EntityFramework'" providerName="System.Data.EntityClient" />
-  </connectionStrings>
+`      <connectionStrings>`
+    `<add name="DBManaEntities" connectionString="metadata=res://*/Model1.csdl|res://*/Model1.ssdl|res://*/Model1.msl;provider=System.Data.SqlClient;provider connection string='data source=(LocalDB)\MSSQLLocalDB;attachdbfilename=&quot;C:\Users\uni1lab\OneDrive\Projects\Visual Studio 2013\UNI1 Mana\DBMana.mdf&quot;;integrated security=True;connect timeout=30;MultipleActiveResultSets=True;App=EntityFramework'" providerName="System.Data.EntityClient" />`
+  `</connectionStrings>`
 
