@@ -2,8 +2,8 @@
 ## Why Workflows?
 There are 3 cores valuables properties to why using Workflow Foundation in .Net application.
 
-1. **Customizable business processes** can be designed by business user that are not comfortable with development. This is best for non-developers, business analysts or support officers.
-   * Re-hosting workflow designer in your own application allow your users to customize their own business processes with a very similar experience as developer experience in visual studio.
+1. **Customizable business processes** can be designed by business users that are not comfortable with development. This is best for non-developers, business analysts or support officers.
+   * Re-hosting workflow designer in your own application allow your users to customize their own business processes with a very similar experience as developer experience in Visual Studio.
    * Developers create business specific activities and these activities appear in the designer.
    * Business user can model and customize business processes dragging & dropping common and specific activities on a flow chart.
 2. **Coordination of long-running work.**
